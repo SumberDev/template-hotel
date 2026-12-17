@@ -1,0 +1,254 @@
+/*
+ * Token desain Hotel Kemuning (gaya Papan Kapur).
+ * SATU-SATUNYA tempat mengganti warna & font template. Primer/aksen tidak boleh biru/ungu (hue 190-300).
+ */
+@import 'tailwindcss';
+@import '@fontsource-variable/lexend';
+@import '@fontsource-variable/source-serif-4';
+
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Source Serif 4 Variable', ui-serif, Georgia, serif;
+	--font-display: 'Lexend Variable', ui-sans-serif, system-ui, sans-serif;
+
+	/* Primer: hijau papan kapur (hue 160) */
+	--color-primary-50: oklch(0.97 0.02 160);
+	--color-primary-100: oklch(0.94 0.035 160);
+	--color-primary-200: oklch(0.88 0.05 160);
+	--color-primary-300: oklch(0.78 0.07 160);
+	--color-primary-400: oklch(0.68 0.08 160);
+	--color-primary-500: oklch(0.58 0.08 160);
+	--color-primary-600: oklch(0.52 0.075 160);
+	--color-primary-700: oklch(0.48 0.07 160);
+	--color-primary-800: oklch(0.4 0.06 160);
+	--color-primary-900: oklch(0.32 0.05 160);
+	--color-primary-950: oklch(0.24 0.04 160);
+
+	/* Aksen: kuning kapur (hue 90) */
+	--color-accent-50: oklch(0.98 0.03 95);
+	--color-accent-100: oklch(0.96 0.06 93);
+	--color-accent-200: oklch(0.93 0.1 92);
+	--color-accent-300: oklch(0.88 0.13 91);
+	--color-accent-400: oklch(0.83 0.14 90);
+	--color-accent-500: oklch(0.76 0.14 85);
+	--color-accent-600: oklch(0.66 0.13 80);
+	--color-accent-700: oklch(0.55 0.11 75);
+	--color-accent-800: oklch(0.45 0.09 72);
+	--color-accent-900: oklch(0.37 0.07 70);
+	--color-accent-950: oklch(0.27 0.05 70);
+
+	--radius-card: 10px;
+	--shadow-card: 0 1px 0 oklch(0.3 0.02 160 / 0.06);
+}
+
+:root {
+	--page: oklch(0.97 0.008 100);
+	--surface: oklch(0.992 0.005 100);
+	--surface-2: oklch(0.945 0.012 100);
+	--line: oklch(0.87 0.015 110);
+	--fg: oklch(0.25 0.025 160);
+	--muted: oklch(0.47 0.02 140);
+	--primary: var(--color-primary-700);
+	--primary-fg: oklch(0.99 0.005 100);
+	--primary-soft: var(--color-primary-100);
+	--primary-soft-fg: var(--color-primary-900);
+	--accent: var(--color-accent-400);
+	--accent-fg: oklch(0.27 0.05 80);
+	--ring: var(--color-primary-600);
+	--hi: oklch(0.9 0.13 95);
+	--hi-fg: oklch(0.25 0.04 90);
+	--board: oklch(0.36 0.05 160);
+	--board-fg: oklch(0.96 0.015 100);
+	--ok: oklch(0.45 0.09 155);
+	--ok-bg: oklch(0.93 0.05 155);
+	--warn: oklch(0.45 0.1 70);
+	--warn-bg: oklch(0.93 0.08 85);
+	--bad: oklch(0.5 0.17 25);
+	--bad-bg: oklch(0.94 0.04 25);
+	--info: oklch(0.44 0.07 185);
+	--info-bg: oklch(0.93 0.035 185);
+	--c1: oklch(0.48 0.07 160);
+	--c2: oklch(0.8 0.14 90);
+	--c3: oklch(0.62 0.1 55);
+	--c4: oklch(0.7 0.05 130);
+	--c5: oklch(0.45 0.07 185);
+}
+
+.dark {
+	--page: oklch(0.2 0.02 165);
+	--surface: oklch(0.245 0.022 165);
+	--surface-2: oklch(0.285 0.024 165);
+	--line: oklch(0.38 0.025 160);
+	--fg: oklch(0.95 0.012 100);
+	--muted: oklch(0.76 0.02 140);
+	--primary: oklch(0.78 0.09 160);
+	--primary-fg: oklch(0.22 0.035 160);
+	--primary-soft: oklch(0.33 0.045 160);
+	--primary-soft-fg: oklch(0.9 0.05 160);
+	--accent: var(--color-accent-400);
+	--accent-fg: oklch(0.25 0.05 80);
+	--ring: oklch(0.78 0.09 160);
+	--hi: oklch(0.42 0.08 92);
+	--hi-fg: oklch(0.97 0.04 95);
+	--board: oklch(0.16 0.02 165);
+	--board-fg: oklch(0.95 0.012 100);
+	--ok: oklch(0.82 0.11 155);
+	--ok-bg: oklch(0.33 0.06 155);
+	--warn: oklch(0.86 0.12 85);
+	--warn-bg: oklch(0.38 0.07 80);
+	--bad: oklch(0.8 0.12 25);
+	--bad-bg: oklch(0.36 0.08 25);
+	--info: oklch(0.82 0.08 185);
+	--info-bg: oklch(0.33 0.05 185);
+	--c1: oklch(0.78 0.09 160);
+	--c2: oklch(0.83 0.14 90);
+	--c3: oklch(0.72 0.1 55);
+	--c4: oklch(0.65 0.05 130);
+	--c5: oklch(0.72 0.08 185);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-ring: var(--ring);
+	--color-board: var(--board);
+	--color-board-fg: var(--board-fg);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+	}
+	h1,
+	h2,
+	h3,
+	h4 {
+		font-family: var(--font-display);
+		letter-spacing: -0.015em;
+	}
+	h1,
+	h2,
+	h3 {
+		scroll-margin-top: 6rem;
+	}
+	:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--hi);
+		color: var(--hi-fg);
+	}
+	[hidden] {
+		display: none !important;
+	}
+}
+
+@layer components {
+	/* Stabilo: setinggi huruf penuh, teks gelap di atas kuning (kontras aman di dua tema) */
+	.hi {
+		background: linear-gradient(var(--hi), var(--hi)) 0 55% / 100% 86% no-repeat;
+		color: var(--hi-fg);
+		padding: 0.02em 0.22em;
+		border-radius: 6px;
+		box-decoration-break: clone;
+		-webkit-box-decoration-break: clone;
+	}
+	/* Pelat nomor kamar */
+	.plate {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+		border: 1.5px solid currentColor;
+		border-radius: 6px;
+		padding: 0.1rem 0.5rem;
+		font-family: var(--font-display);
+		font-size: 0.72rem;
+		font-weight: 600;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		font-variant-numeric: tabular-nums;
+		color: var(--primary);
+	}
+	.chalk-line {
+		border: 0;
+		height: 0;
+		border-top: 2px dashed var(--line);
+	}
+	.leader {
+		flex: 1 1 auto;
+		min-width: 1rem;
+		border-bottom: 2px dotted color-mix(in oklab, var(--muted) 55%, transparent);
+		transform: translateY(-0.28em);
+	}
+	.tabnum {
+		font-variant-numeric: tabular-nums;
+	}
+	.photo {
+		filter: none;
+		transition: filter 0.3s;
+	}
+	.dark .photo {
+		filter: brightness(0.78) saturate(0.9);
+	}
+	.no-scrollbar {
+		scrollbar-width: none;
+	}
+	.no-scrollbar::-webkit-scrollbar {
+		display: none;
+	}
+	.paper {
+		background-image: radial-gradient(color-mix(in oklab, var(--fg) 7%, transparent) 1px, transparent 1.2px);
+		background-size: 18px 18px;
+	}
+	.dash-ui {
+		font-family: var(--font-display);
+		font-size: 0.875rem;
+	}
+}
+
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@keyframes scroll-up {
+	from {
+		transform: translateY(0);
+	}
+	to {
+		transform: translateY(-50%);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

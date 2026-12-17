@@ -1,0 +1,647 @@
+{
+	"brand": {
+		"name": "Hotel Kemuning",
+		"kind": "Hotel",
+		"short": "Kemuning"
+	},
+	"meta": {
+		"description": "Hotel Kemuning, a 32-room family hotel in Prawirotaman, Yogyakarta. Quiet rooms, 160 cm beds, breakfast from 6 a.m., and rates written plainly."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Switch language to Bahasa Indonesia",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode",
+		"system": "Follow system",
+		"light": "Light",
+		"dark": "Dark"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications"
+	},
+	"nav": {
+		"dashboard": "Today's board",
+		"reservasi": "Reservations",
+		"kamar": "Rooms & Housekeeping",
+		"tamu": "Guests & Check-in",
+		"tarif": "Rates & Seasons",
+		"laporan": "Occupancy Report",
+		"website": "View website"
+	},
+	"navbar": {
+		"logout": "Sign out",
+		"role": "Hotel owner"
+	},
+	"action": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete",
+		"export": "Export"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this record?",
+		"deleteText": "Record {item} will be deleted and cannot be restored."
+	},
+	"toast": {
+		"created": "Record added.",
+		"updated": "Changes saved.",
+		"deleted": "Record deleted."
+	},
+	"validation": {
+		"required": "Required.",
+		"email": "Enter a valid email address.",
+		"phone": "Enter a valid phone number, e.g. 0812-5550-0132.",
+		"minPassword": "At least {min} characters.",
+		"positive": "Enter a number above zero.",
+		"integer": "Enter 0 or more.",
+		"agree": "You need to accept the terms.",
+		"dateOrder": "Check-out must be after check-in.",
+		"time": "Use a time format like 14.00."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"businessName": "Hotel name"
+	},
+	"table": {
+		"search": "Search...",
+		"empty": "No matching records.",
+		"showing": "Showing {from} to {to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions"
+	},
+	"status": {
+		"pending": "Pending",
+		"confirmed": "Confirmed",
+		"checkedin": "In house",
+		"checkedout": "Checked out",
+		"cancelled": "Cancelled"
+	},
+	"channel": {
+		"direct": "Direct",
+		"wa": "WhatsApp",
+		"ota": "Online agent",
+		"corporate": "Corporate"
+	},
+	"roomType": {
+		"teduh": "Teduh",
+		"kenanga": "Kenanga",
+		"keluarga": "Family",
+		"suite": "Kemuning Suite"
+	},
+	"roomStatus": {
+		"clean": "Clean",
+		"dirty": "Dirty",
+		"inspecting": "Inspection",
+		"broken": "Out of order"
+	},
+	"taskStatus": {
+		"todo": "Queued",
+		"doing": "In progress",
+		"done": "Done"
+	},
+	"task": {
+		"fullClean": "Full clean",
+		"turndown": "Turndown",
+		"linen": "Linen change",
+		"inspect": "Inspection",
+		"repair": "Repair",
+		"minibar": "Minibar refill"
+	},
+	"season": {
+		"regular": "Regular",
+		"lebaran": "Lebaran",
+		"schoolBreak": "School holiday",
+		"festival": "Jogja Festival",
+		"low": "Low season",
+		"longWeekend": "Long weekend",
+		"newYear": "Christmas and New Year"
+	},
+	"board": {
+		"state": {
+			"arriving": "Arriving",
+			"inhouse": "In house",
+			"departing": "Departing",
+			"cleaning": "Cleaning"
+		},
+		"action": {
+			"arriving": "Check in now",
+			"inhouse": "Ready to check out",
+			"departing": "Check-out done",
+			"cleaning": "Room ready to sell"
+		},
+		"moved": "{name} moved to {state}.",
+		"ready": "Room {room} is ready to sell.",
+		"paid": "Paid",
+		"empty": "Empty",
+		"room": "Room",
+		"status": "Status",
+		"type": "Type",
+		"time": "Time",
+		"channel": "Channel",
+		"balance": "Balance due",
+		"note": "Note"
+	},
+	"dashboard": {
+		"title": "Today's board",
+		"newReservation": "New reservation",
+		"arrivalsPerHour": "Arrivals per hour",
+		"guestsUnit": "guests",
+		"peak": "Peak at {hour}.00",
+		"waitTime": "Check-in wait",
+		"minutes": "min",
+		"waitNote": "Longest {max} min",
+		"occupancyVsTarget": "Occupied vs target",
+		"target": "target {n}%",
+		"roomsUnit": "rooms",
+		"roomsLeft": "{n} rooms still empty",
+		"transactions": "Transactions today",
+		"vsYesterday": "vs yesterday",
+		"occupancy": "Occupied",
+		"board": {
+			"title": "Guest queue board",
+			"arriving": "Arriving",
+			"inhouse": "In house",
+			"departing": "Departing",
+			"cleaning": "Cleaning"
+		},
+		"nights": "{n} nights",
+		"occupancyWeek": "Occupancy, 7 days",
+		"thisWeek": "This week",
+		"lastWeek": "Last week",
+		"channels": "Booking channels",
+		"bookings": "bookings",
+		"revenueByType": "Revenue by room type",
+		"typeRanking": "Top room types this week",
+		"heat": "Occupancy, next 14 days (%)"
+	},
+	"res": {
+		"title": "Reservations",
+		"plate": "Guest book",
+		"add": "New reservation",
+		"edit": "Edit reservation",
+		"byStatus": "Status",
+		"byChannel": "Channel",
+		"arrivals14": "Arrivals, next 14 days",
+		"view": "View",
+		"viewList": "List",
+		"viewCalendar": "Calendar",
+		"calendarNote": "Numbers show the share of rooms occupied per type on that date.",
+		"allStatus": "All statuses",
+		"allChannels": "All channels",
+		"filterStatus": "Filter by status",
+		"filterChannel": "Filter by channel",
+		"search": "Search name, code, phone",
+		"col": {
+			"id": "Code",
+			"guest": "Guest",
+			"room": "Room",
+			"checkIn": "Check-in",
+			"checkOut": "Check-out",
+			"channel": "Channel",
+			"status": "Status",
+			"total": "Total"
+		}
+	},
+	"rooms": {
+		"title": "Rooms & Housekeeping",
+		"plate": "Room plan",
+		"addTask": "Add task",
+		"byStatus": "Room status",
+		"taskProgress": "Today's tasks",
+		"byFloor": "By floor",
+		"occupied": "{n} of {total} rooms occupied",
+		"floor": "Floor",
+		"map": "Floor plan",
+		"filter": "Filter room status",
+		"all": "All",
+		"room": "Room",
+		"occ": "occupied",
+		"dnd": "Do not disturb (DND)",
+		"legend": "Dot in the corner = occupied room. Crossed bell = guest asked not to be disturbed.",
+		"tasks": "Housekeeping tasks",
+		"search": "Search room or staff",
+		"high": "Urgent",
+		"normal": "Normal",
+		"priority": "Priority",
+		"markDone": "Mark as done",
+		"taskDone": "Task marked as done.",
+		"statusSaved": "Room {room} status updated.",
+		"col": {
+			"id": "Code",
+			"room": "Room",
+			"task": "Task",
+			"staff": "Staff",
+			"due": "Time",
+			"status": "Status"
+		}
+	},
+	"guests": {
+		"title": "Guests & Check-in",
+		"plate": "Front desk",
+		"add": "Walk-in guest",
+		"checkinToday": "Check-ins today",
+		"inHouse": "guests in house",
+		"depositHeld": "Deposits held",
+		"depositHint": "from in-house and arriving guests",
+		"topRequests": "Most common requests",
+		"search": "Search guest, phone, request",
+		"checkIn": "Check in",
+		"checkOut": "Check out",
+		"checkedIn": "Guest checked in.",
+		"checkedOut": "Guest checked out.",
+		"until": "until",
+		"none": "No deposit",
+		"nights": "Nights",
+		"col": {
+			"guest": "Guest",
+			"room": "Room",
+			"stay": "Stay",
+			"deposit": "Deposit",
+			"request": "Special request",
+			"status": "Status"
+		}
+	},
+	"tariff": {
+		"title": "Rates & Seasons",
+		"plate": "Rate board",
+		"add": "Add rate",
+		"edit": "Edit rate",
+		"allTypes": "All types",
+		"baseRates": "Base rate per night",
+		"weekendExtra": "Weekend extra",
+		"seasonYear": "2026 season multiplier",
+		"multiplier": "Multiplier",
+		"now": "Now: {name}, rate {pct}%",
+		"nowRegular": "Now: regular season",
+		"breakfast": "Breakfast packages",
+		"pkg": {
+			"solo": "Breakfast for 1",
+			"duo": "Package for two",
+			"family": "Family package (4 guests)",
+			"station": "Breakfast + ride to the station"
+		},
+		"search": "Search season or type",
+		"filterType": "Filter room type",
+		"nightUnit": "nights",
+		"active": "Active",
+		"ended": "Ended",
+		"from": "Start",
+		"to": "End",
+		"col": {
+			"season": "Season",
+			"type": "Type",
+			"period": "Period",
+			"weekday": "Weekday",
+			"weekend": "Weekend",
+			"minStay": "Min. stay",
+			"status": "Status"
+		}
+	},
+	"report": {
+		"title": "Occupancy Report",
+		"plate": "Ledger",
+		"range": "Date range",
+		"last7": "Last 7 days",
+		"last14": "Last 14 days",
+		"last30": "Last 30 days",
+		"exported": "Report exported (demo).",
+		"occupancy": "Occupancy",
+		"revenue": "Room revenue",
+		"vsPrev": "vs previous period",
+		"trend": "Monthly occupancy (%)",
+		"adrDaily": "Daily ADR",
+		"daily": "Daily report",
+		"search": "Search date",
+		"col": {
+			"date": "Date",
+			"sold": "Rooms sold",
+			"occ": "Occupancy",
+			"revenue": "Revenue"
+		},
+		"adr": "ADR",
+		"revpar": "RevPAR"
+	},
+	"auth": {
+		"demoNote": "This is a demo: the sign-in button opens the panel without checking an account.",
+		"backToSite": "Back to the hotel website",
+		"preview": {
+			"plate": "Front desk board",
+			"title": "This is how the Hotel Kemuning panel works at the front desk.",
+			"live": "Live"
+		},
+		"login": {
+			"title": "Sign in to the hotel panel",
+			"subtitle": "For Hotel Kemuning owners and staff.",
+			"remember": "Remember me",
+			"forgot": "Forgot password?",
+			"submit": "Sign in",
+			"noAccount": "No staff account yet?",
+			"register": "Register",
+			"success": "Welcome back."
+		},
+		"register": {
+			"title": "Register a staff account",
+			"subtitle": "Fill in a few details and the owner will approve your account.",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I agree to the panel terms of use.",
+			"submit": "Create account",
+			"haveAccount": "Already have an account?",
+			"login": "Sign in",
+			"success": "Account created. Welcome."
+		},
+		"forgot": {
+			"title": "Forgot password",
+			"subtitle": "Enter your staff email and we will send a reset link.",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"sentTitle": "Check your email",
+			"sentText": "A reset link was sent to {email} (demo, no email is actually sent)."
+		}
+	},
+	"booking": {
+		"title": "Book a room",
+		"hint": "Demo: nothing is sent anywhere. The front desk would contact you to confirm.",
+		"name": "Full name",
+		"phone": "WhatsApp number",
+		"checkIn": "Check-in date",
+		"checkOut": "Check-out date",
+		"room": "Room type",
+		"pax": "Guests",
+		"notes": "Notes (optional)",
+		"notesPh": "E.g. ground floor, extra pillows",
+		"submit": "Send request",
+		"success": "Thank you, {name}. We will message you on WhatsApp within 15 minutes."
+	},
+	"error": {
+		"title": "Page not found",
+		"notFound": "The room you are looking for is not here",
+		"description": "That address is not available. Go back to the home page and try again.",
+		"home": "Back to home"
+	},
+	"landing": {
+		"title": "Hotel Kemuning Yogyakarta: quiet rooms in Prawirotaman",
+		"nav": {
+			"rooms": "Rooms",
+			"promo": "Offer",
+			"why": "Why guests return",
+			"reviews": "Reviews",
+			"location": "Location",
+			"faq": "FAQ",
+			"book": "Book a room",
+			"staff": "Staff"
+		},
+		"hero": {
+			"h1a": "Hotel Kemuning in Yogyakarta:",
+			"h1hi": "sleep soundly",
+			"h1b": "in a truly",
+			"h1c": "quiet room.",
+			"lead": "32 rooms in Prawirotaman, a five-minute walk from coffee shops and gudeg stalls. 160 cm beds, double-glazed windows, breakfast from 6 a.m. Rates are written plainly, with no surprises at checkout.",
+			"book": "Book a room",
+			"rates": "See rates",
+			"visual": "A room access card and a Do Not Disturb hanger resting on a white pillow, with a warm table lamp behind",
+			"plate": "Room 214",
+			"ribbon": "Photos of the rooms and the hotel",
+			"cap1": "Kenanga Room",
+			"cap2": "Key card ready",
+			"cap3": "Reading lamp",
+			"cap4": "Pool terrace"
+		},
+		"alt": {
+			"hero1": "Kenanga Room with a large bed, dark wood wall, and terracotta pillow",
+			"hero2": "A hand opening a warmly lit hotel room door",
+			"hero3": "A round table lamp beside white pillows",
+			"hero4": "A wooden terrace and swimming pool facing coconut palms",
+			"lobby": "Lobby corridor with green drapes and soft armchairs",
+			"room1": "Teduh Room with cream bedding and green cushions",
+			"room2": "Kenanga Room with a large bed and terracotta cushion",
+			"room3": "Family Room with a table lamp and large bed",
+			"room4": "Kemuning Suite with a pool terrace",
+			"why1": "A bed and reading lamp at the bedside",
+			"why2": "A hotel room door opened with a key card",
+			"why3": "A swimming pool and wooden terrace",
+			"why4": "A green-toned room with heavy curtains",
+			"review": "A guest room at Hotel Kemuning"
+		},
+		"welcome": {
+			"plate": "Lobby, ground floor",
+			"title": "Welcome. Your room key is already waiting.",
+			"text": "We do not have a grand lobby. We have soft sofas, warm ginger tea at the front desk, and Pak Wahyu, who remembers the names of returning guests."
+		},
+		"rooms": {
+			"plate": "Rate board",
+			"title1": "Four room types. Prices per night,",
+			"titleHi": "written plainly.",
+			"listLabel": "Room types",
+			"weekend": "Friday and Saturday",
+			"note": "Price per night for two guests, tax and service included. Children under 6 stay free without an extra bed.",
+			"book": "Book {name}",
+			"items": [
+				{
+					"name": "Teduh Room",
+					"meta": "22 m², 160 cm bed, window facing the back garden",
+					"desc": "the quietest, next to the back garden"
+				},
+				{
+					"name": "Kenanga Room",
+					"meta": "28 m², 160 cm bed, work desk, dark wood wall",
+					"desc": "a couples' favourite, with a wide desk"
+				},
+				{
+					"name": "Family Room",
+					"meta": "36 m², one 160 cm bed and one 120 cm bed, sleeps four",
+					"desc": "two beds, sleeps four"
+				},
+				{
+					"name": "Kemuning Suite",
+					"meta": "48 m², sitting area, bathtub, terrace straight to the pool",
+					"desc": "sitting area and a terrace to the pool"
+				}
+			]
+		},
+		"breakfast": {
+			"title": "Today's breakfast board",
+			"dishes": [
+				"Gudeg",
+				"Chicken porridge",
+				"Nasi liwet",
+				"Wedang uwuh"
+			],
+			"items": [
+				"Breakfast for 1",
+				"Package for two",
+				"Family package (4 guests)",
+				"Breakfast + ride to Tugu Station"
+			]
+		},
+		"promo": {
+			"plate": "Weekend package",
+			"title": "Two nights, breakfast for two, check out at three.",
+			"text": "Stay Friday to Sunday in a Kenanga Room. Includes breakfast for two, a welcome wedang uwuh, and late check-out at 3 p.m. at no extra charge.",
+			"unit": "for 2 nights, 2 guests",
+			"valid": "Valid Friday to Sunday, until 28 February 2027.",
+			"cta": "Book this package",
+			"visual": "A waving cloth banner showing the lobby corridor of Hotel Kemuning"
+		},
+		"why": {
+			"plate": "Why guests return",
+			"title": "Four small things that bring guests back.",
+			"items": [
+				{
+					"title": "160 cm bed, two-layer pillows",
+					"text": "White sheets are washed daily and mattresses are replaced every five years. There is a reading lamp on both sides of the bed."
+				},
+				{
+					"title": "Three-minute check-in",
+					"text": "Your key card is printed before you arrive. Walk in, sign, head upstairs. No queue."
+				},
+				{
+					"title": "Pool and terrace open until 9 p.m.",
+					"text": "A small pool on the second floor with rattan loungers. We provide pool towels, so there is no need to carry yours down."
+				},
+				{
+					"title": "Quiet hours from 10 p.m.",
+					"text": "Double-glazed windows and carpet in the corridor. If a guest gets loud we have a friendly word, so your room stays quiet."
+				}
+			]
+		},
+		"reviews": {
+			"plate": "What guests say",
+			"prev": "Previous review",
+			"next": "Next review",
+			"items": [
+				{
+					"quote": "The room is truly quiet. I slept eight hours in the middle of Prawirotaman, and gudeg was waiting in the morning.",
+					"name": "Dewi Lestari",
+					"stay": "3 nights, Kenanga Room, October 2026"
+				},
+				{
+					"quote": "We arrived at two in the afternoon and the key card was ready. The kids went straight to the pool. We will be back next school holiday.",
+					"name": "Andi Pratama",
+					"stay": "2 nights, Family Room, July 2026"
+				},
+				{
+					"quote": "Bu Rina greeted me in the lobby herself and remembered I had asked for an extra pillow a year ago.",
+					"name": "Hendra Wijaya",
+					"stay": "1 night, Teduh Room, September 2026"
+				},
+				{
+					"quote": "The price was exactly what the website said. Nothing added at payment. Hard to find a hotel like that.",
+					"name": "Putri Rahayu",
+					"stay": "2 nights, Kemuning Suite, November 2026"
+				},
+				{
+					"quote": "The reading lamp at the bedside is a small detail that kept me reading until I fell asleep.",
+					"name": "Agus Setiawan",
+					"stay": "4 nights, Kenanga Room, December 2026"
+				}
+			]
+		},
+		"location": {
+			"plate": "Location",
+			"title": "On a quiet lane, five minutes from the buzz.",
+			"distances": "Kraton 1.9 km. Tugu Station 3.1 km. Malioboro 3.4 km. YIA Airport 42 km, about 1 hour 10 minutes.",
+			"address": "Jl. Prawirotaman II No. 18, Brontokusuman, Mergangsan, Yogyakarta 55153",
+			"wa": "Book on WhatsApp",
+			"call": "Call the front desk",
+			"phones": "WhatsApp 0812-5550-0132 · Phone (0274) 555-0132"
+		},
+		"hours": {
+			"items": [
+				{
+					"label": "Front desk",
+					"value": "24 hours"
+				},
+				{
+					"label": "Check-in",
+					"value": "2:00 p.m."
+				},
+				{
+					"label": "Check-out",
+					"value": "12:00 p.m."
+				},
+				{
+					"label": "Breakfast",
+					"value": "6:00 to 10:00 a.m."
+				},
+				{
+					"label": "Pool and terrace",
+					"value": "7:00 a.m. to 9:00 p.m."
+				},
+				{
+					"label": "Quiet hours",
+					"value": "10:00 p.m. to 6:00 a.m."
+				}
+			]
+		},
+		"map": {
+			"alt": "Illustrated map: Hotel Kemuning on Prawirotaman street, near the Kraton, Tugu Station, and Malioboro",
+			"road1": "Jl. Prawirotaman",
+			"road2": "Jl. Parangtritis",
+			"river": "Code River",
+			"kraton": "Kraton",
+			"station": "Station",
+			"malioboro": "Malioboro"
+		},
+		"faq": {
+			"plate": "FAQ",
+			"title": "What guests often ask.",
+			"more": "Still wondering? Message us on WhatsApp and we reply within 15 minutes during working hours.",
+			"items": [
+				{
+					"q": "Can I check in early?",
+					"a": "Yes, if the room is ready, usually from 11 a.m. Let us know the day before. If the room is not ready, we store your luggage for free."
+				},
+				{
+					"q": "Is breakfast included?",
+					"a": "Room rates do not include breakfast. Add the package for two at Rp 110.000 or the family package at Rp 200.000 when you book."
+				},
+				{
+					"q": "Is there car parking?",
+					"a": "Yes, the back yard fits six cars and is free for guests. For a small bus, please tell us first."
+				},
+				{
+					"q": "What if my plans change?",
+					"a": "Free cancellation up to 3 days before check-in. After that we keep a one-night deposit. You can change your dates once at no cost."
+				},
+				{
+					"q": "Can I bring children and babies?",
+					"a": "Of course. Children under 6 stay free without an extra bed. A baby cot is available, please ask when booking."
+				},
+				{
+					"q": "How do I pay?",
+					"a": "Pay at the hotel by cash, card, or QRIS. A deposit of Rp 200.000 to Rp 500.000 is returned at check-out."
+				}
+			]
+		},
+		"footer": {
+			"tagline": "A family hotel in Prawirotaman since 2014. 32 rooms, one small pool, and a front desk that remembers your name.",
+			"addressTitle": "Address",
+			"contactTitle": "Contact",
+			"social": "Instagram @hotelkemuning",
+			"hoursTitle": "Hours",
+			"hours": "Front desk 24 hours. Check-in 2 p.m., check-out 12 p.m.",
+			"staff": "Hotel staff sign-in",
+			"copy": "© 2026 Hotel Kemuning, Prawirotaman, Yogyakarta.",
+			"credit": "Template by"
+		},
+		"no": "No. {n}"
+	}
+}

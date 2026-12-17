@@ -1,0 +1,254 @@
+SUMBERDEV TEMPLATE LICENSE, VERSION 1.0
+SPDX-License-Identifier: LicenseRef-SumberDev-Template-1.0
+Copyright (c) 2026 SumberDev (sumberdev.com). All rights reserved.
+
+This is a source-available, proprietary license. It is NOT an open source license.
+Language: this document is provided in English and Indonesian. For a Licensee who is an
+individual or entity resident or established in Indonesia, the Indonesian text (Part II)
+prevails. For every other Licensee, the English text (Part I) prevails.
+
+======================================================================================
+PART I: ENGLISH
+======================================================================================
+
+1. DEFINITIONS
+   "Licensor"     means SumberDev.
+   "Template"     means the software, source code, designs, layouts, scripts, styles, text,
+                  illustrations, 3D models and documentation contained in this package or
+                  repository, in whole or in part, in original or modified form.
+   "Licensee"     or "You" means the individual or the single legal entity that downloaded
+                  the Template, or that purchased it where the edition is sold ("Pro").
+   "End Product"  means a website, web application, or other product that You build using the
+                  Template and that adds substantial content, data, branding or functionality
+                  of its own, so that it is not a template, theme, starter, UI kit or boilerplate.
+   "Client"       means a person or entity for whom You build or operate an End Product.
+
+2. GRANT OF LICENSE
+   Subject to this license, the Licensor grants You a worldwide, non-exclusive, perpetual,
+   non-transferable and non-sublicensable license to:
+   a. use, copy and modify the Template;
+   b. use the Template to create an unlimited number of End Products, for Yourself or for
+      Clients, including commercial and paid work;
+   c. deliver End Products to Clients, who may then use, host and maintain them, but who do not
+      receive any right to extract or reuse the Template as such.
+
+3. RESTRICTIONS
+   You must NOT:
+   a. sell, resell, rent, lease, sublicense, lend, give away or otherwise distribute the
+      Template, in original or modified form, whether free of charge or for payment, as a
+      template, theme, starter kit, boilerplate, UI kit, design asset pack, or any similar
+      product, or as part of such a product;
+   b. publish the Template, or any substantial part of it, in a public or shared repository,
+      marketplace, file sharing service, download site, package registry or similar place that
+      lets third parties obtain it. (Creating a fork of the official repository using the fork
+      function of the hosting platform, as the platform's terms of service allow, is not a
+      breach by itself; publishing modified or separate copies is);
+   c. share Your purchase, download link or account with persons who are not Yourself, or make
+      a Pro edition available to anyone who has not obtained it under this license;
+   d. claim authorship of the Template, or present it as Your own template product;
+   e. remove or alter copyright notices, the SPDX identifier, or this license file in copies of
+      the Template that You keep;
+   f. use the names, logos or trademarks of the Licensor, except for the plain statement of
+      fact that an End Product was built from a SumberDev template;
+   g. use the Template for any unlawful purpose, or in an End Product whose main purpose is to
+      infringe the rights of others or to deceive people about who operates it.
+
+4. OWNERSHIP
+   The Template is licensed, not sold. The Licensor and its licensors keep all right, title
+   and interest in the Template, including all copyright. No right is granted except those
+   expressly stated in this license. Content and branding that You add to Your End Product
+   remains Yours.
+
+5. PRO EDITIONS
+   A Template marked "Pro" may be used only by the Licensee who obtained it through the
+   Licensor's official channels (including payment where required). One license covers one
+   Licensee. An agency or freelancer may use one license for any number of Clients' End
+   Products, but may not pass the Template itself to Clients (see 2c and 3a).
+
+6. THIRD-PARTY COMPONENTS AND MEDIA
+   The Template depends on third-party open source packages (for example Svelte, SvelteKit,
+   React, Vue, Vite, Tailwind CSS, Three.js, Lucide and Fontsource fonts). They are listed in
+   package.json and package-lock.json and remain under their own licenses, which apply to
+   those components instead of this license. Photographs, if any, are not created or licensed
+   by the Licensor: they come from the sources named in the credits file inside the Template,
+   under the license of that source. They are included as demonstration placeholders. Before
+   You use the Template in a public End Product You must replace them or confirm that You may
+   use them under their source's license, and You may not redistribute them on a stand-alone
+   basis. This license covers only the Licensor's own original work in the Template.
+
+7. SAMPLE DATA
+   Names, addresses, prices, figures, reviews and other data in the Template are fictitious
+   and for demonstration only. They do not refer to real persons or businesses. Any
+   resemblance is coincidental. You are responsible for the content of Your End Product.
+
+8. NO WARRANTY
+   THE TEMPLATE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON
+   INFRINGEMENT, SECURITY, ACCESSIBILITY OR UNINTERRUPTED OR ERROR FREE OPERATION. The Template
+   is a static front end with dummy data. You are responsible for testing it and for adding
+   proper authentication, back end, security hardening and legal compliance (including privacy
+   and consumer law) before any production use.
+
+9. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY INDIRECT,
+   INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFIT, REVENUE, DATA
+   OR GOODWILL, ARISING OUT OF OR RELATED TO THE TEMPLATE OR THIS LICENSE, EVEN IF ADVISED OF
+   THE POSSIBILITY. THE LICENSOR'S TOTAL LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE
+   TEMPLATE (ZERO FOR FREE EDITIONS). Nothing in this license excludes liability that cannot be
+   excluded under applicable law.
+
+10. TERM AND TERMINATION
+    This license lasts as long as the copyright in the Template, unless terminated. It ends
+    automatically and without notice if You breach it. On termination You must stop using the
+    Template and delete all copies of it. End Products that were lawfully delivered to Clients
+    before the breach may continue to be used by those Clients, provided they do not contain
+    the Template in a form that can be extracted and reused as a template. Sections 3 to 4 and
+    6 to 12 survive termination.
+
+11. SUPPORT AND UPDATES
+    Unless the Licensor agrees otherwise in writing, there is no obligation to provide support,
+    fixes or updates.
+
+12. GENERAL
+    a. Governing law: the laws of the Republic of Indonesia, without regard to conflict of law
+       rules. The parties first try to settle a dispute by good faith discussion. If that
+       fails, the courts of the Republic of Indonesia having jurisdiction over the Licensor's
+       domicile have non-exclusive jurisdiction, subject to any mandatory consumer rights You
+       have under the law of Your place of residence.
+    b. If any provision is held unenforceable, the rest remains in force and the provision is
+       replaced by the closest enforceable one.
+    c. A failure to enforce a provision is not a waiver of it.
+    d. This license is the entire agreement about the Template. The Licensor may publish a new
+       version of this license; a version applies to a copy of the Template from the time that
+       copy was obtained, unless You accept a newer one.
+    e. Questions and license requests (for example to redistribute or to obtain a broader
+       license): see sumberdev.com.
+
+======================================================================================
+BAGIAN II: BAHASA INDONESIA
+======================================================================================
+
+LISENSI TEMPLATE SUMBERDEV, VERSI 1.0
+Lisensi ini bersifat proprietari dengan kode sumber yang dapat dibaca (source-available).
+Lisensi ini BUKAN lisensi sumber terbuka (open source).
+
+1. DEFINISI
+   "Pemberi Lisensi"  adalah SumberDev.
+   "Template"         adalah perangkat lunak, kode sumber, desain, tata letak, skrip, gaya, teks,
+                      ilustrasi, model 3D, dan dokumentasi dalam paket atau repositori ini, baik
+                      seluruhnya maupun sebagian, dalam bentuk asli atau yang sudah dimodifikasi.
+   "Penerima Lisensi" atau "Anda" adalah individu atau satu badan hukum yang mengunduh Template,
+                      atau membelinya bila edisinya dijual ("Pro").
+   "Produk Akhir"     adalah situs web, aplikasi web, atau produk lain yang Anda bangun dengan
+                      Template dan yang memuat konten, data, merek, atau fungsi tambahan milik
+                      Anda yang substansial, sehingga bukan template, tema, starter, UI kit,
+                      atau boilerplate.
+   "Klien"            adalah orang atau badan yang untuknya Anda membangun atau mengelola
+                      Produk Akhir.
+
+2. PEMBERIAN LISENSI
+   Dengan tunduk pada lisensi ini, Pemberi Lisensi memberi Anda lisensi yang berlaku di seluruh
+   dunia, non-eksklusif, berlaku selamanya, tidak dapat dialihkan, dan tidak dapat
+   disublisensikan untuk:
+   a. menggunakan, menyalin, dan memodifikasi Template;
+   b. memakai Template untuk membuat Produk Akhir dalam jumlah tidak terbatas, untuk diri
+      sendiri atau untuk Klien, termasuk pekerjaan komersial dan berbayar;
+   c. menyerahkan Produk Akhir kepada Klien, yang kemudian boleh menggunakan, menayangkan, dan
+      memeliharanya, tetapi tidak menerima hak untuk mengekstrak atau memakai ulang Template
+      itu sendiri.
+
+3. LARANGAN
+   Anda TIDAK BOLEH:
+   a. menjual, menjual kembali, menyewakan, melisensikan ulang, meminjamkan, membagikan, atau
+      mendistribusikan Template, baik asli maupun yang dimodifikasi, baik gratis maupun
+      berbayar, sebagai template, tema, starter kit, boilerplate, UI kit, paket aset desain,
+      atau produk sejenis, ataupun sebagai bagian dari produk semacam itu;
+   b. menerbitkan Template atau bagian pentingnya di repositori publik atau bersama,
+      marketplace, layanan berbagi berkas, situs unduhan, registri paket, atau tempat serupa
+      yang memungkinkan pihak ketiga mengambilnya. (Membuat fork dari repositori resmi dengan
+      fitur fork milik platform hosting, sebagaimana diizinkan ketentuan layanan platform itu,
+      bukan pelanggaran tersendiri; menerbitkan salinan yang dimodifikasi atau terpisah adalah
+      pelanggaran);
+   c. membagikan pembelian, tautan unduhan, atau akun Anda kepada orang lain, atau menyediakan
+      edisi Pro bagi siapa pun yang tidak memperolehnya berdasarkan lisensi ini;
+   d. mengaku sebagai pencipta Template, atau menampilkannya sebagai produk template milik Anda;
+   e. menghapus atau mengubah pemberitahuan hak cipta, pengenal SPDX, atau berkas lisensi ini
+      pada salinan Template yang Anda simpan;
+   f. memakai nama, logo, atau merek Pemberi Lisensi, kecuali pernyataan faktual bahwa suatu
+      Produk Akhir dibuat dari template SumberDev;
+   g. memakai Template untuk tujuan melanggar hukum, atau dalam Produk Akhir yang tujuan
+      utamanya melanggar hak pihak lain atau menipu orang tentang siapa pengelolanya.
+
+4. KEPEMILIKAN
+   Template dilisensikan, bukan dijual. Pemberi Lisensi dan para pemberi lisensinya tetap
+   memegang seluruh hak, kepemilikan, dan kepentingan atas Template, termasuk seluruh hak cipta.
+   Tidak ada hak yang diberikan selain yang dinyatakan tegas dalam lisensi ini. Konten dan merek
+   yang Anda tambahkan ke Produk Akhir tetap milik Anda.
+
+5. EDISI PRO
+   Template berlabel "Pro" hanya boleh dipakai oleh Penerima Lisensi yang memperolehnya melalui
+   saluran resmi Pemberi Lisensi (termasuk pembayaran bila diwajibkan). Satu lisensi berlaku
+   untuk satu Penerima Lisensi. Agensi atau freelancer boleh memakai satu lisensi untuk Produk
+   Akhir milik sejumlah Klien, tetapi tidak boleh menyerahkan Template itu sendiri kepada Klien
+   (lihat 2c dan 3a).
+
+6. KOMPONEN DAN MEDIA PIHAK KETIGA
+   Template bergantung pada paket sumber terbuka pihak ketiga (misalnya Svelte, SvelteKit,
+   React, Vue, Vite, Tailwind CSS, Three.js, Lucide, dan font Fontsource). Daftarnya ada di
+   package.json dan package-lock.json, dan tetap tunduk pada lisensinya masing-masing, yang
+   berlaku untuk komponen itu menggantikan lisensi ini. Foto, bila ada, tidak dibuat atau
+   dilisensikan oleh Pemberi Lisensi: foto berasal dari sumber yang disebut pada berkas kredit
+   di dalam Template, dengan lisensi sumber tersebut. Foto disertakan sebagai penampung
+   (placeholder) demonstrasi. Sebelum memakai Template pada Produk Akhir yang tayang publik,
+   Anda wajib menggantinya atau memastikan Anda boleh memakainya menurut lisensi sumbernya,
+   dan Anda tidak boleh mendistribusikannya secara terpisah. Lisensi ini hanya mencakup karya
+   asli Pemberi Lisensi di dalam Template.
+
+7. DATA CONTOH
+   Nama, alamat, harga, angka, ulasan, dan data lain dalam Template adalah rekaan dan hanya
+   untuk demonstrasi. Semuanya tidak merujuk pada orang atau usaha nyata. Kemiripan apa pun
+   adalah kebetulan. Anda bertanggung jawab atas isi Produk Akhir Anda.
+
+8. TANPA JAMINAN
+   TEMPLATE DISEDIAKAN "SEBAGAIMANA ADANYA" DAN "SEBAGAIMANA TERSEDIA", TANPA JAMINAN APA PUN,
+   TERSURAT MAUPUN TERSIRAT, TERMASUK JAMINAN KELAYAKAN DIPERDAGANGKAN, KESESUAIAN UNTUK TUJUAN
+   TERTENTU, TIDAK MELANGGAR HAK, KEAMANAN, AKSESIBILITAS, ATAU OPERASI TANPA GANGGUAN DAN TANPA
+   KESALAHAN. Template adalah antarmuka statis dengan data contoh. Anda bertanggung jawab
+   mengujinya dan menambahkan autentikasi, back end, penguatan keamanan, serta kepatuhan hukum
+   (termasuk pelindungan data pribadi dan hukum konsumen) sebelum pemakaian produksi.
+
+9. BATAS TANGGUNG JAWAB
+   SEJAUH DIIZINKAN HUKUM, PEMBERI LISENSI TIDAK BERTANGGUNG JAWAB ATAS KERUGIAN TIDAK
+   LANGSUNG, INSIDENTAL, KHUSUS, KONSEKUENSIAL, ATAU PUNITIF, ATAU HILANGNYA KEUNTUNGAN,
+   PENDAPATAN, DATA, ATAU REPUTASI, YANG TIMBUL DARI ATAU TERKAIT TEMPLATE ATAU LISENSI INI,
+   BAHKAN BILA TELAH DIBERI TAHU KEMUNGKINANNYA. TOTAL TANGGUNG JAWAB PEMBERI LISENSI TIDAK
+   MELEBIHI JUMLAH YANG ANDA BAYAR UNTUK TEMPLATE (NOL UNTUK EDISI GRATIS). Tidak ada ketentuan
+   dalam lisensi ini yang mengecualikan tanggung jawab yang menurut hukum yang berlaku tidak
+   dapat dikecualikan.
+
+10. JANGKA WAKTU DAN PENGAKHIRAN
+    Lisensi ini berlaku selama hak cipta atas Template, kecuali diakhiri. Lisensi berakhir
+    otomatis dan tanpa pemberitahuan bila Anda melanggarnya. Setelah berakhir Anda wajib
+    berhenti memakai Template dan menghapus seluruh salinannya. Produk Akhir yang sudah
+    diserahkan secara sah kepada Klien sebelum pelanggaran boleh terus dipakai Klien tersebut,
+    asalkan tidak memuat Template dalam bentuk yang dapat diekstrak dan dipakai ulang sebagai
+    template. Pasal 3 sampai 4 dan 6 sampai 12 tetap berlaku setelah pengakhiran.
+
+11. DUKUNGAN DAN PEMBARUAN
+    Kecuali Pemberi Lisensi menyetujui lain secara tertulis, tidak ada kewajiban memberikan
+    dukungan, perbaikan, atau pembaruan.
+
+12. KETENTUAN UMUM
+    a. Hukum yang berlaku: hukum Republik Indonesia, tanpa memperhatikan kaidah pertentangan
+       hukum. Para pihak lebih dulu berusaha menyelesaikan sengketa dengan musyawarah dengan
+       itikad baik. Bila gagal, pengadilan di Republik Indonesia yang berwenang atas domisili
+       Pemberi Lisensi memiliki yurisdiksi non-eksklusif, dengan tetap menghormati hak konsumen
+       yang bersifat wajib menurut hukum tempat tinggal Anda.
+    b. Bila ada ketentuan yang dinyatakan tidak dapat diberlakukan, ketentuan lainnya tetap
+       berlaku dan ketentuan itu diganti dengan yang terdekat yang dapat diberlakukan.
+    c. Tidak menegakkan suatu ketentuan bukan berarti melepaskan ketentuan itu.
+    d. Lisensi ini adalah keseluruhan perjanjian mengenai Template. Pemberi Lisensi dapat
+       menerbitkan versi baru; suatu versi berlaku untuk salinan Template sejak salinan itu
+       diperoleh, kecuali Anda menerima versi yang lebih baru.
+    e. Pertanyaan dan permintaan lisensi (misalnya untuk mendistribusikan ulang atau meminta
+       lisensi yang lebih luas): lihat sumberdev.com.

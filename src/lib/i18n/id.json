@@ -1,0 +1,647 @@
+{
+	"brand": {
+		"name": "Hotel Kemuning",
+		"kind": "Hotel",
+		"short": "Kemuning"
+	},
+	"meta": {
+		"description": "Hotel Kemuning, hotel keluarga 32 kamar di Prawirotaman, Yogyakarta. Kamar senyap, kasur 160 cm, sarapan mulai pukul 06.00, tarif tertulis jelas."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang",
+		"system": "Ikuti sistem",
+		"light": "Terang",
+		"dark": "Gelap"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi"
+	},
+	"nav": {
+		"dashboard": "Papan hari ini",
+		"reservasi": "Reservasi",
+		"kamar": "Kamar & Housekeeping",
+		"tamu": "Tamu & Check-in",
+		"tarif": "Tarif & Musim",
+		"laporan": "Laporan Okupansi",
+		"website": "Lihat website"
+	},
+	"navbar": {
+		"logout": "Keluar",
+		"role": "Pemilik hotel"
+	},
+	"action": {
+		"save": "Simpan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus",
+		"export": "Ekspor"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "Data {item} akan dihapus dan tidak bisa dikembalikan."
+	},
+	"toast": {
+		"created": "Data berhasil ditambahkan.",
+		"updated": "Perubahan tersimpan.",
+		"deleted": "Data dihapus."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"phone": "Masukkan nomor telepon yang valid, mis. 0812-5550-0132.",
+		"minPassword": "Minimal {min} karakter.",
+		"positive": "Masukkan angka lebih dari nol.",
+		"integer": "Masukkan angka 0 atau lebih.",
+		"agree": "Anda perlu menyetujui syarat dan ketentuan.",
+		"dateOrder": "Tanggal keluar harus setelah tanggal masuk.",
+		"time": "Gunakan format jam 14.00."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"businessName": "Nama hotel"
+	},
+	"table": {
+		"search": "Cari...",
+		"empty": "Tidak ada data yang cocok.",
+		"showing": "Menampilkan {from} sampai {to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi"
+	},
+	"status": {
+		"pending": "Menunggu",
+		"confirmed": "Dikonfirmasi",
+		"checkedin": "Menginap",
+		"checkedout": "Sudah check-out",
+		"cancelled": "Batal"
+	},
+	"channel": {
+		"direct": "Langsung",
+		"wa": "WhatsApp",
+		"ota": "Agen online",
+		"corporate": "Korporat"
+	},
+	"roomType": {
+		"teduh": "Teduh",
+		"kenanga": "Kenanga",
+		"keluarga": "Keluarga",
+		"suite": "Suite Kemuning"
+	},
+	"roomStatus": {
+		"clean": "Bersih",
+		"dirty": "Kotor",
+		"inspecting": "Inspeksi",
+		"broken": "Rusak"
+	},
+	"taskStatus": {
+		"todo": "Antre",
+		"doing": "Dikerjakan",
+		"done": "Selesai"
+	},
+	"task": {
+		"fullClean": "Bersih total",
+		"turndown": "Turn-down",
+		"linen": "Ganti linen",
+		"inspect": "Inspeksi",
+		"repair": "Perbaikan",
+		"minibar": "Isi minibar"
+	},
+	"season": {
+		"regular": "Reguler",
+		"lebaran": "Lebaran",
+		"schoolBreak": "Libur sekolah",
+		"festival": "Festival Jogja",
+		"low": "Sepi",
+		"longWeekend": "Libur panjang",
+		"newYear": "Natal dan Tahun Baru"
+	},
+	"board": {
+		"state": {
+			"arriving": "Akan tiba",
+			"inhouse": "Menginap",
+			"departing": "Check-out",
+			"cleaning": "Dibersihkan"
+		},
+		"action": {
+			"arriving": "Check-in sekarang",
+			"inhouse": "Siap check-out",
+			"departing": "Check-out selesai",
+			"cleaning": "Kamar siap dijual"
+		},
+		"moved": "{name} dipindah ke kolom {state}.",
+		"ready": "Kamar {room} siap dijual.",
+		"paid": "Lunas",
+		"empty": "Kosong",
+		"room": "Kamar",
+		"status": "Status",
+		"type": "Tipe",
+		"time": "Jam",
+		"channel": "Kanal",
+		"balance": "Sisa bayar",
+		"note": "Catatan"
+	},
+	"dashboard": {
+		"title": "Papan hari ini",
+		"newReservation": "Reservasi baru",
+		"arrivalsPerHour": "Tiba per jam",
+		"guestsUnit": "tamu",
+		"peak": "Puncak pukul {hour}.00",
+		"waitTime": "Waktu tunggu check-in",
+		"minutes": "menit",
+		"waitNote": "Terlama {max} menit",
+		"occupancyVsTarget": "Terisi vs target",
+		"target": "target {n}%",
+		"roomsUnit": "kamar",
+		"roomsLeft": "{n} kamar masih kosong",
+		"transactions": "Nilai transaksi hari ini",
+		"vsYesterday": "vs kemarin",
+		"occupancy": "Terisi",
+		"board": {
+			"title": "Papan antrean tamu",
+			"arriving": "Akan tiba",
+			"inhouse": "Menginap",
+			"departing": "Check-out",
+			"cleaning": "Dibersihkan"
+		},
+		"nights": "{n} malam",
+		"occupancyWeek": "Okupansi 7 hari",
+		"thisWeek": "Minggu ini",
+		"lastWeek": "Minggu lalu",
+		"channels": "Kanal pemesanan",
+		"bookings": "pesanan",
+		"revenueByType": "Pendapatan per tipe kamar",
+		"typeRanking": "Tipe terlaris minggu ini",
+		"heat": "Okupansi 14 hari ke depan (%)"
+	},
+	"res": {
+		"title": "Reservasi",
+		"plate": "Buku tamu",
+		"add": "Reservasi baru",
+		"edit": "Ubah reservasi",
+		"byStatus": "Status",
+		"byChannel": "Kanal",
+		"arrivals14": "Tiba 14 hari ke depan",
+		"view": "Tampilan",
+		"viewList": "Daftar",
+		"viewCalendar": "Kalender",
+		"calendarNote": "Angka menunjukkan persen kamar terisi per tipe pada tanggal itu.",
+		"allStatus": "Semua status",
+		"allChannels": "Semua kanal",
+		"filterStatus": "Saring status",
+		"filterChannel": "Saring kanal",
+		"search": "Cari nama, nomor, telepon",
+		"col": {
+			"id": "Kode",
+			"guest": "Tamu",
+			"room": "Kamar",
+			"checkIn": "Masuk",
+			"checkOut": "Keluar",
+			"channel": "Kanal",
+			"status": "Status",
+			"total": "Total"
+		}
+	},
+	"rooms": {
+		"title": "Kamar & Housekeeping",
+		"plate": "Denah kamar",
+		"addTask": "Tambah tugas",
+		"byStatus": "Status kamar",
+		"taskProgress": "Tugas hari ini",
+		"byFloor": "Per lantai",
+		"occupied": "{n} dari {total} kamar terisi",
+		"floor": "Lantai",
+		"map": "Denah",
+		"filter": "Saring status kamar",
+		"all": "Semua",
+		"room": "Kamar",
+		"occ": "terisi",
+		"dnd": "Jangan ganggu (DND)",
+		"legend": "Titik di sudut = kamar terisi. Ikon lonceng coret = tamu minta jangan diganggu.",
+		"tasks": "Tugas housekeeping",
+		"search": "Cari kamar atau petugas",
+		"high": "Mendesak",
+		"normal": "Biasa",
+		"priority": "Prioritas",
+		"markDone": "Tandai selesai",
+		"taskDone": "Tugas ditandai selesai.",
+		"statusSaved": "Status kamar {room} diperbarui.",
+		"col": {
+			"id": "Kode",
+			"room": "Kamar",
+			"task": "Tugas",
+			"staff": "Petugas",
+			"due": "Jam",
+			"status": "Status"
+		}
+	},
+	"guests": {
+		"title": "Tamu & Check-in",
+		"plate": "Meja resepsionis",
+		"add": "Tamu walk-in",
+		"checkinToday": "Check-in hari ini",
+		"inHouse": "tamu sedang menginap",
+		"depositHeld": "Deposit dipegang",
+		"depositHint": "dari tamu menginap dan yang akan tiba",
+		"topRequests": "Permintaan terbanyak",
+		"search": "Cari tamu, telepon, permintaan",
+		"checkIn": "Check-in",
+		"checkOut": "Check-out",
+		"checkedIn": "Tamu berhasil check-in.",
+		"checkedOut": "Tamu berhasil check-out.",
+		"until": "sampai",
+		"none": "Tanpa deposit",
+		"nights": "Malam",
+		"col": {
+			"guest": "Tamu",
+			"room": "Kamar",
+			"stay": "Menginap",
+			"deposit": "Deposit",
+			"request": "Permintaan khusus",
+			"status": "Status"
+		}
+	},
+	"tariff": {
+		"title": "Tarif & Musim",
+		"plate": "Papan tarif",
+		"add": "Tambah tarif",
+		"edit": "Ubah tarif",
+		"allTypes": "Semua tipe",
+		"baseRates": "Tarif dasar per malam",
+		"weekendExtra": "Tambahan akhir pekan",
+		"seasonYear": "Pengali musim 2026",
+		"multiplier": "Pengali",
+		"now": "Sekarang: {name}, tarif {pct}%",
+		"nowRegular": "Sekarang: musim reguler",
+		"breakfast": "Paket sarapan",
+		"pkg": {
+			"solo": "Sarapan 1 orang",
+			"duo": "Paket berdua",
+			"family": "Paket keluarga (4 orang)",
+			"station": "Sarapan + antar ke stasiun"
+		},
+		"search": "Cari musim atau tipe",
+		"filterType": "Saring tipe kamar",
+		"nightUnit": "malam",
+		"active": "Berlaku",
+		"ended": "Selesai",
+		"from": "Mulai",
+		"to": "Sampai",
+		"col": {
+			"season": "Musim",
+			"type": "Tipe",
+			"period": "Periode",
+			"weekday": "Hari biasa",
+			"weekend": "Akhir pekan",
+			"minStay": "Min. menginap",
+			"status": "Status"
+		}
+	},
+	"report": {
+		"title": "Laporan Okupansi",
+		"plate": "Buku besar",
+		"range": "Rentang waktu",
+		"last7": "7 hari terakhir",
+		"last14": "14 hari terakhir",
+		"last30": "30 hari terakhir",
+		"exported": "Laporan diekspor (demo).",
+		"occupancy": "Okupansi",
+		"revenue": "Pendapatan kamar",
+		"vsPrev": "vs periode lalu",
+		"trend": "Okupansi bulanan (%)",
+		"adrDaily": "ADR harian",
+		"daily": "Laporan harian",
+		"search": "Cari tanggal",
+		"col": {
+			"date": "Tanggal",
+			"sold": "Kamar terjual",
+			"occ": "Okupansi",
+			"revenue": "Pendapatan"
+		},
+		"adr": "ADR",
+		"revpar": "RevPAR"
+	},
+	"auth": {
+		"demoNote": "Ini demo: tombol masuk langsung membuka panel tanpa pemeriksaan akun.",
+		"backToSite": "Kembali ke website hotel",
+		"preview": {
+			"plate": "Papan resepsionis",
+			"title": "Beginilah panel Hotel Kemuning bekerja di meja resepsionis.",
+			"live": "Langsung"
+		},
+		"login": {
+			"title": "Masuk panel hotel",
+			"subtitle": "Untuk pemilik dan staf Hotel Kemuning.",
+			"remember": "Ingat saya",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"noAccount": "Belum punya akun staf?",
+			"register": "Daftar",
+			"success": "Selamat datang kembali."
+		},
+		"register": {
+			"title": "Daftar akun staf",
+			"subtitle": "Isi data singkat, pemilik akan menyetujui akun Anda.",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya setuju dengan syarat penggunaan panel.",
+			"submit": "Buat akun",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun dibuat. Selamat datang."
+		},
+		"forgot": {
+			"title": "Lupa kata sandi",
+			"subtitle": "Masukkan email staf, kami kirim tautan untuk mengatur ulang.",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Cek email Anda",
+			"sentText": "Tautan pengaturan ulang dikirim ke {email} (demo, tidak ada email yang benar-benar terkirim)."
+		}
+	},
+	"booking": {
+		"title": "Pesan kamar",
+		"hint": "Demo: data tidak dikirim ke mana pun. Resepsionis akan menghubungi Anda untuk konfirmasi.",
+		"name": "Nama lengkap",
+		"phone": "Nomor WhatsApp",
+		"checkIn": "Tanggal masuk",
+		"checkOut": "Tanggal keluar",
+		"room": "Tipe kamar",
+		"pax": "Tamu",
+		"notes": "Catatan (opsional)",
+		"notesPh": "Mis. lantai bawah, bantal tambahan",
+		"submit": "Kirim permintaan",
+		"success": "Terima kasih, {name}. Kami hubungi lewat WhatsApp dalam 15 menit."
+	},
+	"error": {
+		"title": "Halaman tidak ditemukan",
+		"notFound": "Kamar yang Anda cari tidak ada di sini",
+		"description": "Alamat yang dibuka tidak tersedia. Kembali ke beranda dan coba lagi.",
+		"home": "Ke beranda"
+	},
+	"landing": {
+		"title": "Hotel Kemuning Yogyakarta: kamar tenang di Prawirotaman",
+		"nav": {
+			"rooms": "Kamar",
+			"promo": "Promo",
+			"why": "Kenapa kembali",
+			"reviews": "Ulasan",
+			"location": "Lokasi",
+			"faq": "Tanya jawab",
+			"book": "Pesan kamar",
+			"staff": "Masuk"
+		},
+		"hero": {
+			"h1a": "Hotel Kemuning di Yogyakarta:",
+			"h1hi": "tidur nyenyak",
+			"h1b": "di kamar yang",
+			"h1c": "senyap.",
+			"lead": "32 kamar di Prawirotaman, lima menit jalan kaki dari kedai kopi dan warung gudeg. Kasur 160 cm, jendela dobel, sarapan mulai pukul 06.00. Tarif ditulis jelas, tanpa kejutan di akhir.",
+			"book": "Pesan kamar",
+			"rates": "Lihat tarif",
+			"visual": "Kartu akses kamar dan gantungan Jangan Ganggu di atas bantal putih, dengan lampu meja hangat",
+			"plate": "Kamar 214",
+			"ribbon": "Foto kamar dan suasana hotel",
+			"cap1": "Kamar Kenanga",
+			"cap2": "Kartu kunci siap",
+			"cap3": "Lampu baca",
+			"cap4": "Teras kolam"
+		},
+		"alt": {
+			"hero1": "Kamar Kenanga dengan kasur besar, dinding kayu gelap, dan bantal terakota",
+			"hero2": "Tangan membuka pintu kamar hotel yang hangat",
+			"hero3": "Lampu meja bulat di samping bantal putih",
+			"hero4": "Teras kayu dan kolam renang menghadap pohon kelapa",
+			"lobby": "Lorong lobi dengan tirai hijau dan kursi empuk",
+			"room1": "Kamar Teduh dengan sprei krem dan bantal hijau",
+			"room2": "Kamar Kenanga dengan kasur besar dan bantal terakota",
+			"room3": "Kamar Keluarga dengan lampu meja dan kasur besar",
+			"room4": "Suite Kemuning dengan teras kolam renang",
+			"why1": "Kasur dan lampu baca di sisi tempat tidur",
+			"why2": "Pintu kamar terbuka dengan kartu kunci",
+			"why3": "Kolam renang dan teras kayu",
+			"why4": "Kamar bernuansa hijau dengan tirai tebal",
+			"review": "Kamar tamu Hotel Kemuning"
+		},
+		"welcome": {
+			"plate": "Lobi, lantai dasar",
+			"title": "Selamat datang. Kunci kamar Anda sudah kami siapkan.",
+			"text": "Kami tidak punya lobi yang megah. Kami punya sofa empuk, teh jahe hangat di meja resepsionis, dan Pak Wahyu yang hafal nama tamu langganan."
+		},
+		"rooms": {
+			"plate": "Papan tarif",
+			"title1": "Empat tipe kamar. Harga per malam",
+			"titleHi": "tertulis jelas.",
+			"listLabel": "Tipe kamar",
+			"weekend": "Jumat dan Sabtu",
+			"note": "Harga per malam untuk dua tamu, sudah termasuk pajak dan pelayanan. Anak di bawah 6 tahun menginap gratis tanpa kasur tambahan.",
+			"book": "Pesan {name}",
+			"items": [
+				{
+					"name": "Kamar Teduh",
+					"meta": "22 m², kasur 160 cm, jendela menghadap taman belakang",
+					"desc": "paling senyap, dekat taman belakang"
+				},
+				{
+					"name": "Kamar Kenanga",
+					"meta": "28 m², kasur 160 cm, meja kerja, dinding kayu gelap",
+					"desc": "favorit pasangan, meja kerja lebar"
+				},
+				{
+					"name": "Kamar Keluarga",
+					"meta": "36 m², satu kasur 160 cm dan satu 120 cm, muat empat orang",
+					"desc": "dua kasur, muat empat orang"
+				},
+				{
+					"name": "Suite Kemuning",
+					"meta": "48 m², ruang duduk, bathtub, teras langsung ke kolam",
+					"desc": "ruang duduk dan teras ke kolam"
+				}
+			]
+		},
+		"breakfast": {
+			"title": "Papan sarapan hari ini",
+			"dishes": [
+				"Gudeg",
+				"Bubur ayam",
+				"Nasi liwet",
+				"Wedang uwuh"
+			],
+			"items": [
+				"Sarapan 1 orang",
+				"Paket berdua",
+				"Paket keluarga (4 orang)",
+				"Sarapan + antar ke Stasiun Tugu"
+			]
+		},
+		"promo": {
+			"plate": "Paket akhir pekan",
+			"title": "Dua malam, sarapan berdua, pulang jam tiga sore.",
+			"text": "Menginap Jumat sampai Minggu di Kamar Kenanga. Termasuk sarapan berdua, wedang uwuh sambutan, dan late check-out pukul 15.00 tanpa biaya tambahan.",
+			"unit": "untuk 2 malam, 2 tamu",
+			"valid": "Berlaku Jumat sampai Minggu, sampai 28 Februari 2027.",
+			"cta": "Pesan paket ini",
+			"visual": "Spanduk kain berkibar dengan foto lorong lobi Hotel Kemuning"
+		},
+		"why": {
+			"plate": "Kenapa tamu kembali",
+			"title": "Empat hal kecil yang membuat tamu kembali.",
+			"items": [
+				{
+					"title": "Kasur 160 cm, bantal dua lapis",
+					"text": "Sprei putih dicuci setiap hari, kasur diganti tiap lima tahun. Lampu baca ada di kedua sisi tempat tidur."
+				},
+				{
+					"title": "Check-in tiga menit",
+					"text": "Kartu kunci sudah dicetak sebelum Anda tiba. Datang, tanda tangan, naik ke kamar. Tidak perlu mengantre."
+				},
+				{
+					"title": "Kolam dan teras buka sampai 21.00",
+					"text": "Kolam kecil di lantai dua dengan kursi rotan. Handuk kolam kami sediakan, tidak perlu membawa dari kamar."
+				},
+				{
+					"title": "Jam tenang mulai 22.00",
+					"text": "Jendela dobel dan karpet di lorong. Tamu yang berisik kami ajak bicara baik-baik, supaya kamar Anda tetap senyap."
+				}
+			]
+		},
+		"reviews": {
+			"plate": "Kata tamu",
+			"prev": "Ulasan sebelumnya",
+			"next": "Ulasan berikutnya",
+			"items": [
+				{
+					"quote": "Kamarnya senyap betul. Saya tidur delapan jam di tengah Prawirotaman, dan paginya gudeg sudah menunggu.",
+					"name": "Dewi Lestari",
+					"stay": "3 malam, Kamar Kenanga, Oktober 2026"
+				},
+				{
+					"quote": "Kami tiba jam dua siang, kartu kuncinya sudah siap. Anak-anak langsung berenang. Libur sekolah depan kami pasti kembali.",
+					"name": "Andi Pratama",
+					"stay": "2 malam, Kamar Keluarga, Juli 2026"
+				},
+				{
+					"quote": "Bu Rina sendiri yang menyapa di lobi dan ingat saya pernah minta bantal tambahan setahun lalu.",
+					"name": "Hendra Wijaya",
+					"stay": "1 malam, Kamar Teduh, September 2026"
+				},
+				{
+					"quote": "Harganya sama persis seperti yang tertulis di website. Tidak ada tambahan apa pun saat bayar. Jarang ketemu hotel seperti ini.",
+					"name": "Putri Rahayu",
+					"stay": "2 malam, Suite Kemuning, November 2026"
+				},
+				{
+					"quote": "Lampu baca di sisi kasur itu detail kecil yang bikin saya betah membaca sampai ngantuk.",
+					"name": "Agus Setiawan",
+					"stay": "4 malam, Kamar Kenanga, Desember 2026"
+				}
+			]
+		},
+		"location": {
+			"plate": "Lokasi",
+			"title": "Di gang yang tenang, lima menit dari keramaian.",
+			"distances": "Kraton 1,9 km. Stasiun Tugu 3,1 km. Malioboro 3,4 km. Bandara YIA 42 km, sekitar 1 jam 10 menit.",
+			"address": "Jl. Prawirotaman II No. 18, Brontokusuman, Mergangsan, Yogyakarta 55153",
+			"wa": "Pesan lewat WhatsApp",
+			"call": "Telepon resepsionis",
+			"phones": "WhatsApp 0812-5550-0132 · Telepon (0274) 555-0132"
+		},
+		"hours": {
+			"items": [
+				{
+					"label": "Resepsionis",
+					"value": "24 jam"
+				},
+				{
+					"label": "Check-in",
+					"value": "14.00"
+				},
+				{
+					"label": "Check-out",
+					"value": "12.00"
+				},
+				{
+					"label": "Sarapan",
+					"value": "06.00 sampai 10.00"
+				},
+				{
+					"label": "Kolam dan teras",
+					"value": "07.00 sampai 21.00"
+				},
+				{
+					"label": "Jam tenang",
+					"value": "22.00 sampai 06.00"
+				}
+			]
+		},
+		"map": {
+			"alt": "Ilustrasi peta: Hotel Kemuning di Jalan Prawirotaman, dekat Kraton, Stasiun Tugu, dan Malioboro",
+			"road1": "Jl. Prawirotaman",
+			"road2": "Jl. Parangtritis",
+			"river": "Kali Code",
+			"kraton": "Kraton",
+			"station": "Stasiun",
+			"malioboro": "Malioboro"
+		},
+		"faq": {
+			"plate": "Tanya jawab",
+			"title": "Yang sering ditanyakan tamu.",
+			"more": "Belum terjawab? Kirim pesan lewat WhatsApp, kami balas dalam 15 menit pada jam kerja.",
+			"items": [
+				{
+					"q": "Boleh check-in lebih awal?",
+					"a": "Bisa jika kamar sudah siap, biasanya mulai pukul 11.00. Kabari kami sehari sebelumnya. Kalau kamar belum siap, titip koper gratis."
+				},
+				{
+					"q": "Apakah sarapan sudah termasuk?",
+					"a": "Harga kamar belum termasuk sarapan. Tambahkan paket berdua Rp 110.000 atau paket keluarga Rp 200.000 saat memesan."
+				},
+				{
+					"q": "Ada parkir mobil?",
+					"a": "Ada, muat enam mobil di halaman belakang, gratis untuk tamu menginap. Untuk bus kecil, mohon kabari dulu."
+				},
+				{
+					"q": "Bagaimana kalau jadwal berubah?",
+					"a": "Pembatalan gratis sampai 3 hari sebelum check-in. Setelahnya kami menahan deposit satu malam. Tanggal bisa diubah sekali tanpa biaya."
+				},
+				{
+					"q": "Boleh membawa anak dan bayi?",
+					"a": "Boleh. Anak di bawah 6 tahun gratis tanpa kasur tambahan. Baby cot tersedia, mohon diminta saat memesan."
+				},
+				{
+					"q": "Bagaimana cara membayar?",
+					"a": "Bayar di hotel dengan tunai, kartu, atau QRIS. Deposit Rp 200.000 sampai Rp 500.000 dikembalikan saat check-out."
+				}
+			]
+		},
+		"footer": {
+			"tagline": "Hotel keluarga di Prawirotaman sejak 2014. 32 kamar, satu kolam kecil, dan resepsionis yang hafal nama tamu.",
+			"addressTitle": "Alamat",
+			"contactTitle": "Kontak",
+			"social": "Instagram @hotelkemuning",
+			"hoursTitle": "Jam",
+			"hours": "Resepsionis 24 jam. Check-in 14.00, check-out 12.00.",
+			"staff": "Masuk staf hotel",
+			"copy": "© 2026 Hotel Kemuning, Prawirotaman, Yogyakarta.",
+			"credit": "Template oleh"
+		},
+		"no": "No. {n}"
+	}
+}
